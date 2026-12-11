@@ -2,7 +2,7 @@
 name = "thunder-byte-scanner"
 version = "0.1.0"
 edition = "2021"
-license = "MIT"
+license = "Unlicense"
 description = "Rust bindings for Thunder Byte Scanner (TBS), a multi-pattern masked memory scanning engine"
 build = "build.rs"
 

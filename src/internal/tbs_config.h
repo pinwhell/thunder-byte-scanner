@@ -10,7 +10,7 @@
 #endif
 
 #if defined(_MSC_VER)
-#define TBS_INLINE __forceinline
+#define TBS_INLINE static __forceinline
 #else
 #define TBS_INLINE static inline __attribute__((always_inline))
 #endif

@@ -5,13 +5,13 @@
 
 #if defined(_MSC_VER) && !defined(__clang__)
 #include <intrin.h>
-static TBS_INLINE uint32_t tbs_sse42_ctz32(uint32_t x) {
+TBS_INLINE uint32_t tbs_sse42_ctz32(uint32_t x) {
     unsigned long idx = 0;
     _BitScanForward(&idx, x);
     return (uint32_t)idx;
 }
 #else
-static TBS_INLINE uint32_t tbs_sse42_ctz32(uint32_t x) {
+TBS_INLINE uint32_t tbs_sse42_ctz32(uint32_t x) {
     return (uint32_t)__builtin_ctz(x);
 }
 #endif

@@ -324,4 +324,4 @@ benchmark_regions (avx2, 2 patterns x 100 regions x 64K):  1.357 ms/scan
 
 ## License
 
-MIT License — see [LICENSE](LICENSE).
+The Unlicense (public domain) — see [LICENSE](LICENSE).

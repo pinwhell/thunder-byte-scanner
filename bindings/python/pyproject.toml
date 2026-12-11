@@ -8,7 +8,7 @@ version = "0.1.0"
 description = "Python ctypes bindings for Thunder Byte Scanner (TBS)"
 readme = "../../README.md"
 requires-python = ">=3.8"
-license = { text = "MIT" }
+license = { text = "Unlicense" }
 
 [tool.setuptools.packages.find]
 where = ["."]

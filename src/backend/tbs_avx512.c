@@ -5,7 +5,7 @@
 
 #if defined(_MSC_VER) && !defined(__clang__)
 #include <intrin.h>
-static TBS_INLINE uint32_t tbs_avx512_ctz64(uint64_t x) {
+TBS_INLINE uint32_t tbs_avx512_ctz64(uint64_t x) {
 #if defined(_M_X64)
     unsigned long idx = 0;
     _BitScanForward64(&idx, x);
@@ -22,7 +22,7 @@ static TBS_INLINE uint32_t tbs_avx512_ctz64(uint64_t x) {
 #endif
 }
 #else
-static TBS_INLINE uint32_t tbs_avx512_ctz64(uint64_t x) {
+TBS_INLINE uint32_t tbs_avx512_ctz64(uint64_t x) {
     return (uint32_t)__builtin_ctzll(x);
 }
 #endif
