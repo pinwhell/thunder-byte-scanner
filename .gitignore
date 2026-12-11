@@ -1,0 +1,9 @@
+build/
+build-*/
+bindings/rust/target/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.vs/
+*.user

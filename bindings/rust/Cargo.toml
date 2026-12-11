@@ -1,0 +1,11 @@
+[package]
+name = "thunder-byte-scanner"
+version = "0.1.0"
+edition = "2021"
+license = "MIT"
+description = "Rust bindings for Thunder Byte Scanner (TBS), a multi-pattern masked memory scanning engine"
+build = "build.rs"
+
+[lib]
+name = "thunder_byte_scanner"
+path = "src/lib.rs"

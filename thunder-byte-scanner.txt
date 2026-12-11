@@ -1,0 +1,6 @@
+what is it for?
+do you have multiple masked memory patterns to efficiently search across one or more memory regions? thunder byte scanner is for you.
+do you need to search dozens or hundreds of signatures for a common target without independently scanning memory for each pattern? thunder byte scanner is for you.
+do your signatures require hexadecimal, binary masks, wildcards or partial-bit matching? thunder byte scanner is for you.
+do you need each pattern to search its own linked list of memory regions while benefiting from coordinated multi-pattern execution? thunder byte scanner is for you.
+do you want cpu-optimized matching, reusable compiled patterns and immediate callback-based results without dynamically growing result arrays? thunder byte scanner is for you.

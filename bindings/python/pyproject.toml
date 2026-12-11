@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "thunder-byte-scanner"
+version = "0.1.0"
+description = "Python ctypes bindings for Thunder Byte Scanner (TBS)"
+readme = "../../README.md"
+requires-python = ">=3.8"
+license = { text = "MIT" }
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["thunder_byte_scanner*"]
